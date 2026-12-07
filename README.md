@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![NVIDIA Inception](https://img.shields.io/badge/NVIDIA%20Inception-Program%20Member-76B900?logo=nvidia&logoColor=white)](https://www.nvidia.com/en-us/startups/)
 [![NASA Space Apps 2026](https://img.shields.io/badge/NASA%20Space%20Apps-2026%20Global%20Participant-0B3D91?logo=nasa&logoColor=white)](https://www.spaceappschallenge.org/)
-[![Galactic Problem Solver](https://img.shields.io/badge/NASA%20Recognition-Galactic%20Problem%20Solver-0284c7?logo=nasa&logoColor=white)](https://github.com/PYGRASSREAL/pygrassreal-odyssey)
+[![Galactic Problem Solver](https://img.shields.io/badge/NASA%20Recognition-Galactic%20Problem%20Solver-0284c7?logo=nasa&logoColor=white)](https://www.spaceappschallenge.org/)
 [![Magic String](https://img.shields.io/badge/Magic-PY4S-purple.svg)](#-binary-layout-overview)
 [![Engines](https://img.shields.io/badge/Engines-Unreal%205%20%7C%20Unity%20%7C%20Three.js%20%7C%20Python-purple.svg)](#%EF%B8%8F-official-implementations)
 
@@ -26,20 +26,6 @@
 </a>
 
 <p><strong>PyGrassReal is a member of the NVIDIA Inception program</strong>, nurturing cutting-edge startups revolutionizing spatial computing, neural rendering, and generative 4D technologies.</p>
-
-<br/>
-
-<div align="center" style="background: linear-gradient(135deg, rgba(11,61,145,0.15) 0%, rgba(2,132,199,0.15) 100%); border: 1px solid rgba(56,189,248,0.4); border-radius: 12px; padding: 18px 24px; margin: 18px auto; max-width: 850px;">
-  <p style="margin: 0 0 12px 0; font-size: 1.1em; color: #38bdf8; font-weight: bold;">
-    🌌 NASA Space Apps Challenge 2026 Official Recognition
-  </p>
-  <a href="https://github.com/PYGRASSREAL/pygrassreal-odyssey">
-    <img src="assets/nasa-spaceapps-certificate-galactic-problem-solver.jpg" alt="NASA Space Apps 2026 - Galactic Problem Solver Certificate" width="600" style="border-radius: 8px; box-shadow: 0 8px 30px rgba(0,0,0,0.6);" />
-  </a>
-  <p style="margin: 14px 0 0 0; font-size: 0.95em; color: #cbd5e1; line-height: 1.6;">
-    The PyGrassReal spatial standard lineage successfully powered <a href="https://github.com/PYGRASSREAL/pygrassreal-odyssey"><strong>PyGrassReal Odyssey: Space Mission Design Game</strong></a>, achieving &gt;97% deep-space telemetry savings and earning the official <strong>Galactic Problem Solver</strong> recognition from NASA.
-  </p>
-</div>
 
 </div>
 
@@ -204,6 +190,20 @@ if (isPy4sBuffer(arrayBuffer)) {
 |---|---|---|
 | **NVIDIA Inception Program** | **Official Program Member** | [🟢 Program Details](https://www.nvidia.com/en-us/startups/) |
 | **Creator & Rights Holder** | **PyGrassReal AI** | [🌐 pygrassreal.ai](https://pygrassreal.ai) |
+
+<br />
+
+<div align="center" style="background: linear-gradient(135deg, rgba(11,61,145,0.15) 0%, rgba(2,132,199,0.15) 100%); border: 1px solid rgba(56,189,248,0.4); border-radius: 12px; padding: 18px 24px; margin: 18px auto; max-width: 850px;">
+  <p style="margin: 0 0 12px 0; font-size: 1.1em; color: #38bdf8; font-weight: bold;">
+    🌌 NASA Space Apps Challenge 2026 Official Recognition
+  </p>
+  <a href="https://www.spaceappschallenge.org/">
+    <img src="assets/nasa-spaceapps-certificate-galactic-problem-solver.jpg" alt="NASA Space Apps 2026 - Galactic Problem Solver Certificate" width="600" style="border-radius: 8px; box-shadow: 0 8px 30px rgba(0,0,0,0.6);" />
+  </a>
+  <p style="margin: 14px 0 0 0; font-size: 0.95em; color: #cbd5e1; line-height: 1.6;">
+    The PyGrassReal spatial standard lineage served as the core foundation for our NASA Space Apps Challenge 2026 submission, achieving &gt;97% deep-space telemetry savings and earning the official <strong>Galactic Problem Solver</strong> recognition from NASA.
+  </p>
+</div>
 
 ---
 
